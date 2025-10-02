@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vigilantes — El Himno de la Casa</title>
+  <meta name="description" content="Cerveza Vigilantes: destape oficial y lanzamiento del himno. House épico + coros.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#0b0d10; --card:#12161b; --ink:#e8f0ff; --muted:#97a3b6;
+      --accent:#00d084; --accent2:#ffb000;
+      --radius:18px; --pad:18px; --max:1100px;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;background:radial-gradient(1200px 600px at 10% -10%, #12202a 0%, #0b0d10 40%), #0b0d10;color:var(--ink);font-family:Montserrat,system-ui,-apple-system,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{max-width:var(--max);margin:auto;padding:20px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:14px}
+    .brand{display:flex;align-items:center;gap:12px}
+    .brand img{width:44px;height:44px;object-fit:contain;filter:drop-shadow(0 0 8px rgba(0,208,132,.35))}
+    .brand h1{font-size:20px;margin:0;font-weight:800;letter-spacing:.5px}
+    nav{display:flex;gap:14px;flex-wrap:wrap}
+    nav a{padding:10px 14px;border-radius:12px;background:transparent;border:1px solid #1c2430;color:var(--muted)}
+    nav a:hover{border-color:var(--accent);color:var(--ink)}
+    .hero{margin:26px 0;padding:28px;border-radius:var(--radius);
+      background:linear-gradient(135deg, rgba(0,208,132,.12), rgba(255,176,0,.10)), url('https://images.unsplash.com/photo-1559526324-593bc073d938?q=80&w=1600&auto=format&fit=crop') center/cover no-repeat; 
+      position:relative; overflow:hidden}
+    .hero .shade{position:absolute;inset:0;background:linear-gradient(180deg, rgba(11,13,16,.3) 0%, #0b0d10 120%)}
+    .hero-content{position:relative;z-index:2;max-width:760px}
+    .eyebrow{color:var(--accent2);font-weight:700;letter-spacing:.2em;font-size:12px;text-transform:uppercase}
+    h2.title{font-size:clamp(28px,5vw,52px);line-height:1.05;margin:.2em 0 .4em}
+    p.lede{color:var(--muted);font-size:clamp(14px,2.5vw,18px);max-width:60ch}
+    .cta{display:flex;gap:12px;margin-top:16px;flex-wrap:wrap}
+    .btn{padding:12px 16px;border-radius:12px;border:1px solid transparent;font-weight:700}
+    .btn.primary{background:var(--accent);color:#06120c}
+    .btn.secondary{border-color:#243042;color:var(--ink);background:rgba(255,255,255,.04)}
+    .grid{display:grid;gap:18px;margin:28px 0}
+    .two{grid-template-columns:1fr;}.three{grid-template-columns:1fr}
+    @media (min-width:820px){ .two{grid-template-columns:1.1fr .9fr} .three{grid-template-columns:repeat(3,1fr)} }
+    .card{background:var(--card);border:1px solid #1a2230;border-radius:var(--radius);padding:var(--pad);box-shadow:0 10px 40px rgba(0,0,0,.25)}
+    .card h3{margin:0 0 8px;font-size:20px}
+    .meta{color:var(--muted);font-size:14px}
+    .pill{display:inline-flex;align-items:center;gap:8px;background:#0f1319;border:1px solid #1f2a38;padding:8px 12px;border-radius:999px;color:var(--muted)}
+    .icon{width:18px;height:18px;display:inline-block}
+    .links{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+    .store{display:inline-flex;align-items:center;gap:8px;background:#0e151c;border:1px solid #1c2735;padding:10px 12px;border-radius:12px}
+    .store:hover{border-color:var(--accent)}
+    .poster{aspect-ratio:16/9;border-radius:14px;overflow:hidden;background:#0a0f14;border:1px solid #1b2533}
+    .poster iframe{width:100%;height:100%;border:0}
+    footer{margin:40px 0 20px;color:#6f7b8c;font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+    .badge{color:#06120c;background:var(--accent);font-weight:800;padding:6px 10px;border-radius:10px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <img src="assets/logo.png" alt="Vigilantes Logo" /> <!-- 🔧 reemplaza ruta -->
+        <h1>Vigilantes</h1>
+      </div>
+      <nav>
+        <a href="#himno">Himno</a>
+        <a href="#evento">Destape</a>
+        <a href="#merch">Merch</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="shade"></div>
+      <div class="hero-content">
+        <span class="eyebrow">Lanzamiento especial</span>
+        <h2 class="title">El Himno de la Casa</h2>
+        <p class="lede">
+          House épico con coros — hecho para cantar con el vaso en alto.  
+          El ritmo de Vigilantes, destilado en una sola pista.
+        </p>
+        <div class="cta">
+          <a class="btn primary" href="#himno">Escuchar ahora</a>
+          <a class="btn secondary" href="#evento">Info del destape</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="himno" class="grid two">
+      <div class="card">
+        <h3>El Himno (versión single)</h3>
+        <p class="meta">Disponible en todas las plataformas. Añádelo a tus historias y etiqueta <strong>@cervezavigilantes</strong>.</p>
+        <div class="links">
+          <a class="store" href="https://open.spotify.com/track/xxxx" target="_blank" rel="noopener">Spotify</a> <!-- 🔧 link real -->
+          <a class="store" href="https://music.apple.com/" target="_blank" rel="noopener">Apple Music</a>
+          <a class="store" href="https://www.tiktok.com/" target="_blank" rel="noopener">TikTok</a>
+          <a class="store" href="https://youtube.com/" target="_blank" rel="noopener">YouTube</a>
+        </div>
+      </div>
+      <div class="card poster">
+        <!-- 🔧 opcional: incrusta canvas/visual o video de YouTube del himno -->
+        <iframe src="https://www.youtube.com/embed/VIDEO_ID?rel=0&controls=1" title="Himno Vigilantes"></iframe>
+      </div>
+    </section>
+
+    <section id="evento" class="grid two">
+      <div class="card">
+        <h3>Destape Oficial</h3>
+        <p class="meta">Domingo 05 de octubre 2025 — 12:00 PM</p>
+        <div class="pill"><span class="icon">🍺</span><span>Zorra Bistro Pub</span></div>
+        <p style="margin-top:10px;color:var(--ink)">Diagonal Golfo de Cortés #4140 · Entrada libre.</p>
+        <div class="links">
+          <a class="btn primary" href="https://maps.google.com?q=Diagonal+Golfo+de+Cort%C3%A9s+4140" target="_blank">Cómo llegar</a>
+          <a class="btn secondary" href="#" target="_blank">Añadir al calendario</a>
+        </div>
+      </div>
+      <div class="card">
+        <h3>¿Quieres apoyar?</h3>
+        <p class="meta">Comparte el himno en tus historias con el hashtag <strong>#HimnoVigilantes</strong>. Las mejores se fijan en el perfil.</p>
+        <div class="links">
+          <a class="store" href="#" target="_blank">Descargar assets (logo + flyer)</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="merch" class="grid three">
+      <div class="card">
+        <h3>Playera Oficial</h3>
+        <p class="meta">Algodón premium, estampado en relieve.</p>
+        <div class="links"><a class="btn secondary" href="#">Ver tienda</a></div>
+      </div>
+      <div class="card">
+        <h3>Vaso Cervecero</h3>
+        <p class="meta">Edición limitada del destape.</p>
+        <div class="links"><a class="btn secondary" href="#">Ver tienda</a></div>
+      </div>
+      <div class="card">
+        <h3>Stickers Pack</h3>
+        <p class="meta">Para heladera, laptop y growlers.</p>
+        <div class="links"><a class="btn secondary" href="#">Ver tienda</a></div>
+      </div>
+    </section>
+
+    <footer>
+      <span>© Vigilantes 2025 · Guadalajara</span>
+      <span class="badge">House épico + coros</span>
+    </footer>
+  </div>
+</body>
+</html>
